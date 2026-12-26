@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dom-na-olchovoy.github.io/guesthouse/sitemap.xml
