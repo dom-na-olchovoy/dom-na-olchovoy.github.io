@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 96 96">
+  <title>Дом на Ольховой</title>
+  <circle cx="48" cy="48" r="48" fill="#192e25"/>
+  <circle cx="67" cy="22" r="8" fill="#f3bf6b"/>
+  <path d="M12 53 39 22 54 39 60 33 84 59" fill="none" stroke="#fff9e8" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M22 66 48 42 74 66H66V78H30V66Z" fill="#fff9e8"/>
+  <path fill="#192e25" d="M41 78V60H55V78Z"/>
+  <path fill="#f3bf6b" d="M44 78V63H52V78Z"/>
+</svg>
